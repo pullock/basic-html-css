@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.flex__box {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}
+.flex__box .flex__box-inner__block {
+  flex: 1;
+  height: 100%;
+}/*# sourceMappingURL=styles.css.map */
